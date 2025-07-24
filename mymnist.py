@@ -16,7 +16,7 @@ test_images = mnist_test.data.float().reshape(10000, 28*28) / 255.0
 test_labels = mnist_test.targets
 
 one_hot_test_labels = torch.zeros(len(test_labels), 10)
-one_hot_test_labels[torch.arange(len(test_labels)), test_labels] = 1
+one_hot_test_labels[torch.arange(len(test_labels)), test_labels] = 1 # gjerg
 
 torch.manual_seed(1)
 
