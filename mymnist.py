@@ -63,6 +63,7 @@ for j in range(iterations):
         test_layer_0 = test_images[test_batch_start:test_batch_end]
         test_layer_1 = tanh(test_layer_0 @ weights_0_1)
         test_layer_2 = test_layer_1 @ weights_1_2
+        
 
         test_batch_labels = one_hot_test_labels[test_batch_start:test_batch_end]
         test_error += torch.sum((test_batch_labels - test_layer_2) ** 2).item()
